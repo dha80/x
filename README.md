@@ -2,6 +2,8 @@
 
 An Arabic, right-to-left clone of the X home feed: post, like, retweet, reply and search.
 
+### 🔗 [Live Demo](https://dha80.github.io/x/)
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![RTL](https://img.shields.io/badge/Arabic-RTL-2E7D32?style=flat-square)
 
 ![X (Twitter) Clone — Arabic preview](screenshots/preview.png)
